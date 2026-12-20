@@ -17,9 +17,24 @@ Technical Concepts	30 នាទី
 # យប់ 9:00 - 10:00
 Practical Lab 60 នាទី
 
+1
+Level 1 — Remember
+អាចប្រាប់និយមន័យបាន។
+2
+Level 2 — Understand
+អាចពន្យល់ពីរបៀបដំណើរការ។
+3
+Level 3 — Apply
+អាចអនុវត្តដោយខ្លួនឯង។
+4
+Level 4 — Analyze
+អាចវិភាគបញ្ហា និងរកមូលហេតុ។
+5
+Level 5 — Teach
+អាចបង្រៀនអ្នកដទៃឱ្យយល់បាន។
 
 រៀងរាល់សប្ដាហ៍៖
-- 4 ថ្ងៃរៀនមេរៀនថ្មី។
+- 4 ថ្ងៃរៀនមេរៀនថ្មី។ >> Computer Fundemantal 2 ថ្ងៃ >> Networking 2 ថ្ងៃ
 - 1 ថ្ងៃអនុវត្ត Lab។
 - 1 ថ្ងៃធ្វើ Project ឬ Challenge។
 - 1 ថ្ងៃរំលឹកមេរៀន និងធ្វើតេស្ត។
