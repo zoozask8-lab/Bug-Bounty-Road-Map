@@ -2,18 +2,20 @@
 
 របៀបរៀនប្រចាំថ្ងៃ
 ខ្ញុំណែនាំឱ្យប្រើវិធីសិក្សា 4 ផ្នែក៖
-សកម្មភាព	ពេលវេលា
+សកម្មភាព
+Theory (ទ្រឹស្តី) 30 នាទី
+Technical Concepts 30 នាទី
+Practical Lab 60 នាទី
+Notes & Review 30 នាទី
+សរុប 2.5 ម៉ោង
+
+#  ព្រឹក 4:30 - 6:00                      
+Notes & Review	30 នាទី​​ មេរៀនពីយប់       
 Theory (ទ្រឹស្តី)	30 នាទី
 Technical Concepts	30 នាទី
-Practical Lab	60 នាទី
-Notes & Review	30 នាទី
-សរុប	2.5 ម៉ោង
 
-#  ព្រឹក 4:30 - 6:00                         យប់ 9 - 10
-Notes & Review	30 នាទី​​ មេរៀនពីយប់       Practical Lab 60 នាទី
-Theory (ទ្រឹស្តី)	30 នាទី
-Technical Concepts	30 នាទី
-
+# យប់ 9:00 - 10:00
+Practical Lab 60 នាទី
 
 
 រៀងរាល់សប្ដាហ៍៖
