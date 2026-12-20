@@ -9,6 +9,12 @@ Practical Lab	60 នាទី
 Notes & Review	30 នាទី
 សរុប	2.5 ម៉ោង
 
+#  ព្រឹក 4:30 - 6:00                         យប់ 9 - 10
+Notes & Review	30 នាទី​​ មេរៀនពីយប់       Practical Lab 60 នាទី
+Theory (ទ្រឹស្តី)	30 នាទី
+Technical Concepts	30 នាទី
+
+
 
 រៀងរាល់សប្ដាហ៍៖
 - 4 ថ្ងៃរៀនមេរៀនថ្មី។
