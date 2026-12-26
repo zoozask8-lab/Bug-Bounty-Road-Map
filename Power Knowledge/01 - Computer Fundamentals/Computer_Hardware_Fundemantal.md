@@ -38,6 +38,27 @@ Select-Object Name, NumberOfCores, NumberOfLogicalProcessors, MaxClockSpeed
 + Get-CimInstance Win32_Processor |
 Select-Object Name, Manufacturer, ProcessorId
 
+
+
+
+# ពិនិត្យ RAM ក្នុង Windows
++ Get-CimInstance Win32_PhysicalMemory |
+Select-Object Manufacturer, Capacity, Speed, PartNumber
+
+# ពិនិត្យ RAM សរុប និង RAM ដែលនៅទំនេរ
++ Get-CimInstance Win32_OperatingSystem |
+Select-Object TotalVisibleMemorySize, FreePhysicalMemory
+
+# ដើម្បីបម្លែងទៅ GB៖
++ Get-CimInstance Win32_OperatingSystem |
+ForEach-Object {
+    [PSCustomObject]@{
+        TotalGB = [math]::Round($_.TotalVisibleMemorySize / 1MB, 2)
+        FreeGB  = [math]::Round($_.FreePhysicalMemory / 1MB, 2)
+    }
+}
+
+
 image (https://graded-cs-resources.github.io/IB-Computer-Science-Notes/paper1/np2.3_architecture.html?utm_source=chatgpt.com)
 
 
